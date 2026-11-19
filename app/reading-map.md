@@ -55,6 +55,7 @@
 | 文件 | 读什么 |
 |---|---|
 | `bots/cormini/persona/memory.ts` | 「工作区即记忆」的一种做法 |
+| `docs/personas.md` 的「换 Memory 后端」 | 旧 bot 的记忆留在原存储时,Persona 怎么接上 |
 | `docs/runs.md` | 事件库与日志的落盘形状,历史数据往哪搬 |
 
 ## 校验与排错
